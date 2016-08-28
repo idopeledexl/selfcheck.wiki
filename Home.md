@@ -1,0 +1,1 @@
+All the documentation and notes can be found here: https://developers.exlibrisgroup.com/blog/Self-Check-Web-Based-Application 
